@@ -3,7 +3,7 @@ describe 'dhcp', type: :class do
   let(:default_params) do
     {
       'dnsdomain'           => ['sampledomain.com', '1.1.1.in-addr.arpa'],
-      'nameservers'         => ['1.1.1.1'],
+      'nameservers'         => ['8.8.8.8'],
       'nameservers_ipv6'    => ['1:5ee:bad::c0de'],
       'dhcp_conf_header'    => 'INTERNAL_TEMPLATE',
       'dhcp_conf_ddns'      => 'INTERNAL_TEMPLATE',
